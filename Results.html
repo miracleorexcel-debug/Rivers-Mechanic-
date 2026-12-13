@@ -25,7 +25,14 @@
     <div class="love-box">
       <p><strong>❤️ Did we help you?</strong></p>
       <p>Rivers Mechanic is free. If it saved you, you can show some love with any small amount.</p>
-      <p>OPay: <strong>7036743948</strong></p>
+
+      <a href="https://paystack.shop/pay/rivers-mechanic" target="_blank" rel="noopener"
+         style="display:block; text-align:center; padding:12px; background:#0b1f4d;
+                color:#fff; border-radius:30px; text-decoration:none;">❤️ Show Love</a>
+
+      <p>Or transfer to OPay:<br>
+         <strong id="opay-number">8116314951</strong><br>
+         Rivers Mechanic</p>
       <button type="button" onclick="copyNumber()">Copy OPay number</button>
     </div>
 
@@ -37,15 +44,19 @@
   </footer>
 
   <script>
-    const OPAY_NUMBER = "8116314951";
-
     // Copy the OPay number
     function copyNumber() {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(OPAY_NUMBER).then(function () {
-          alert("OPay number copied. Thank you!");
-        });
+      const number = document.getElementById("opay-number").textContent;
+      const failed = "Press and hold the number to copy it.";
+
+      if (!navigator.clipboard) {
+        alert(failed);
+        return;
       }
+
+      navigator.clipboard.writeText(number)
+        .then(function () { alert("OPay number copied. Thank you!"); })
+        .catch(function () { alert(failed); });
     }
 
     // Stops weird characters from breaking the page

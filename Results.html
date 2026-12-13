@@ -21,6 +21,14 @@
       <div id="output"></div>
     </div>
 
+    <!-- Show love box -->
+    <div class="love-box">
+      <p><strong>❤️ Did we help you?</strong></p>
+      <p>Rivers Mechanic is free. If it saved you, you can show some love with any small amount.</p>
+      <p>OPay: <strong>7036743948</strong></p>
+      <button type="button" onclick="copyNumber()">Copy OPay number</button>
+    </div>
+
     <a class="back-link" href="index.html">← Search again</a>
   </main>
 
@@ -29,6 +37,17 @@
   </footer>
 
   <script>
+    const OPAY_NUMBER = "7036743948";
+
+    // Copy the OPay number
+    function copyNumber() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(OPAY_NUMBER).then(function () {
+          alert("OPay number copied. Thank you!");
+        });
+      }
+    }
+
     // Stops weird characters from breaking the page
     function esc(text) {
       const div = document.createElement("div");

@@ -171,3 +171,25 @@ a:focus-visible {
   outline: 3px solid #4a6cf7;
   outline-offset: 2px;
 }
+
+/* Show love box */
+.love-box {
+  margin: 20px;
+  padding: 15px;
+  background: #fff7e0;
+  border: 1px dashed #c99700;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.love-box p {
+  margin: 6px 0;
+}
+
+.love-box button {
+  width: auto;
+  margin: 10px auto 0;
+  padding: 10px 20px;
+  background: #0a0a3d;
+  border-radius: 25px;
+}

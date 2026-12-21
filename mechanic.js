@@ -12,6 +12,14 @@ const mechanics = [
     phone: "",
     lga: "Obio/Akpor",
     location: "Elelenwo",
+    specialty: "Vulcanizer",
+    landmark: "Beside Stailian Junction and Standard Junction"
+  },
+   {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo",
     specialty: "mechanic",
     landmark: "opposite Standard Junction"
   },

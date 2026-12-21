@@ -7,6 +7,14 @@ const mechanics = [
     specialty: "Vulcanizer",
     landmark: "Opposite Eze gbaka gbaka"
   },
+   {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo",
+    specialty: "mechanic",
+    landmark: "opposite Standard Junction"
+  },
   {
     name: "",
     phone: "",
@@ -47,14 +55,7 @@ const mechanics = [
     specialty: "Vulcanizer",
     landmark: "Beside Rockward Junction"
   },
-  {
-    name: "",
-    phone: "",
-    lga: "Obio/Akpor",
-    location: "Elelenwo",
-    specialty: "Vulcanizer",
-    landmark: "Beside Stailian Junction and opposite Standard Junction"
-  },
+ 
   {
     name: "",
     phone: "", 

@@ -44,21 +44,6 @@
   </footer>
 
   <script>
-    // Copy the OPay number
-    function copyNumber() {
-      const number = document.getElementById("opay-number").textContent;
-      const failed = "Press and hold the number to copy it.";
-
-      if (!navigator.clipboard) {
-        alert(failed);
-        return;
-      }
-
-      navigator.clipboard.writeText(number)
-        .then(function () { alert("OPay number copied. Thank you!"); })
-        .catch(function () { alert(failed); });
-    }
-
     // Stops weird characters from breaking the page
     function esc(text) {
       const div = document.createElement("div");

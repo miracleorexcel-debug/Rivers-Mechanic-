@@ -25,15 +25,7 @@
     <div class="love-box">
       <p><strong>❤️ Did we help you?</strong></p>
       <p>Rivers Mechanic is free. If it saved you, you can show some love with any small amount.</p>
-
-      <a href="https://paystack.shop/pay/rivers-mechanic" target="_blank" rel="noopener"
-         style="display:block; text-align:center; padding:12px; background:#0b1f4d;
-                color:#fff; border-radius:30px; text-decoration:none;">❤️ Show Love</a>
-
-      <p>Or transfer to OPay:<br>
-         <strong id="opay-number">8116314951</strong><br>
-         Rivers Mechanic</p>
-      <button type="button" onclick="copyNumber()">Copy OPay number</button>
+      <a href="PASTE_YOUR_PAYSTACK_LINK_HERE" class="call-btn">❤️ Show love</a>
     </div>
 
     <a class="back-link" href="index.html">← Search again</a>
@@ -79,8 +71,8 @@
 
           result += `
             <div class="mechanic-card">
+              <p class="specialty">${esc(m.specialty)}</p>
               <h3>${esc(m.name)}</h3>
-              <p><strong>Specialty:</strong> ${esc(m.specialty)}</p>
               <p><strong>Landmark:</strong> ${esc(m.landmark)}, ${esc(m.location)}</p>
               <p><strong>Phone:</strong> ${esc(m.phone)}</p>
               <a href="tel:${dialNumber}" class="call-btn">📞 Call Now</a>

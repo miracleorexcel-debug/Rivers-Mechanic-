@@ -193,3 +193,18 @@ a:focus-visible {
   background: #0a0a3d;
   border-radius: 25px;
 }
+
+
+/* Specialty badge: Vulcanizer / Mechanic */
+.specialty {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  background: #0a0a3d;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 6px;
+}

@@ -55,7 +55,7 @@ const mechanics = [
   // Elelenwo//
    {
     name: "",
-    phone: "",
+    phone: "08116314951",
     lga: "Obio/Akpor",
     location: "Elelenwo",
     specialty: "Mechanic",
@@ -87,7 +87,7 @@ const mechanics = [
   },
   {
     name: "",
-    phone: "9120004593",
+    phone: "09120004593",
     lga: "Obio/Akpor",
     location: "Elelenwo",
     specialty: "Battery technician",

@@ -86,8 +86,7 @@
 
       if (count === 0) {
         summary.textContent = "";
-        output.innerHTML = "<p>"No mechanic has registered in this community yet. We're working to expand our network. Please check back soon."
-          </p>";
+        output.innerHTML = <p> "No mechanic has registered in this community yet. We're working to expand our network. Please check back soon."</p>;
       } else {
         summary.textContent = count + (count === 1 ? " mechanic" : " mechanics") + " near you:";
         output.innerHTML = result;

@@ -1,7 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"> 
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="qeL9fHvLI3VO4gnq2lRZ9t3LwYumMRAZgTpqq0N0gME">
   <title>RIVERS MECHANIC</title>
@@ -40,8 +41,7 @@
     </form>
 
     <p>
-    
-      <a href="mailto: excelnwieekpughi@gmail.com?subject=Add%20Me%20as%20a%20Mechanic&body=Name:%0AState:%0ALGA:%0ATown:%0ALandmark:%0ASpecialty:%0APhone:">
+      <a href="mailto:excelnwieekpughi@gmail.com?subject=Add%20Me%20as%20a%20Mechanic&body=Name:%0AState:%0ALGA:%0ATown:%0ALandmark:%0ASpecialty:%0APhone:">
         Are you a mechanic? Get listed
       </a>
     </p>
@@ -52,11 +52,302 @@
   </footer>
 
   <script>
-    // Each LGA and its towns
+    // Rivers State: 23 LGAs and selected major communities.
+
     const lgaTowns = {
-      "Obio/Akpor": ["Elelenwo", "Rumuola", "Choba", "Woji", "Rumuomasi", "Rumuokwurusi"],
-      "Port Harcourt": ["Diobu", "Mile 1", "Mile 3", "Borokiri"],
-      "Eleme": ["Akpajo", "Aleto", "Alesa", "Alode", "Agbonchia", "Ogale", "Onne", "Ebubu", "Eteo", "Ekporo"]
+
+      "Abua/Odual": [
+        "Abua",
+        "Emugh an",
+        "Otapha",
+        "Okpeden",
+        "Agada",
+        "Emelego",
+        "Emago-Kugbo",
+        "Akani",
+        "Anyu"
+      ],
+
+      "Ahoada East": [
+        "Ahoada",
+        "Uppata",
+        "Akoh",
+        "Odiabidi",
+        "Ihuaba",
+        "Ahoada Town"
+      ],
+
+      "Ahoada West": [
+        "Akinima",
+        "Mbiama",
+        "Joinkrama",
+        "Ediro",
+        "Ubie",
+        "Igbuduya"
+      ],
+
+      "Akuku-Toru": [
+        "Abonnema",
+        "Obonoma",
+        "Kula",
+        "Soku",
+        "Idama",
+        "Abissa",
+        "Buguma Waterside"
+      ],
+
+      "Andoni": [
+        "Ngo",
+        "Ikuru Town",
+        "Unyeada",
+        "Agwut-Obolo",
+        "Asarama",
+        "Ataba",
+        "Ibotirem",
+        "Samanga",
+        "Oyorokoto"
+      ],
+
+      "Asari-Toru": [
+        "Buguma",
+        "Iria",
+        "Ilelema",
+        "Angulama",
+        "Sime",
+        "Tema",
+        "Abalama",
+        "Minama"
+      ],
+
+      "Bonny": [
+        "Bonny",
+        "Finima",
+        "Abalamabie",
+        "Dema",
+        "Oguede",
+        "Kalaibiama",
+        "Oloma",
+        "Ayambo"
+      ],
+
+      "Degema": [
+        "Degema",
+        "Bille",
+        "Bakana",
+        "Abonnema Waterside",
+        "Obuama",
+        "Ke",
+        "Tombia",
+        "Usokun",
+        "Bukuma"
+      ],
+
+      "Eleme": [
+        "Akpajo",
+        "Aleto",
+        "Alesa",
+        "Alode",
+        "Agbonchia",
+        "Ogale",
+        "Onne",
+        "Ebubu",
+        "Eteo",
+        "Ekporo"
+      ],
+
+      "Emohua": [
+        "Emohua",
+        "Rumuewhor",
+        "Rumuji",
+        "Oduoha",
+        "Elele-Alimini",
+        "Ibaa",
+        "Ndele",
+        "Ogbakiri",
+        "Ubimini",
+        "Ogu"
+      ],
+
+      "Etche": [
+        "Okehi",
+        "Chokocho",
+        "Eberi",
+        "Umuoye",
+        "Okomoko",
+        "Obite",
+        "Igbo",
+        "Ozuzu",
+        "Mba",
+        "Igbodo"
+      ],
+
+      "Gokana": [
+        "Bodo",
+        "B-Dere",
+        "K-Dere",
+        "Bomu",
+        "Kpor",
+        "Lewe",
+        "Gbe",
+        "Mogho",
+        "Nweol",
+        "Barako",
+        "Biara",
+        "Yeghe",
+        "Bera"
+      ],
+
+      "Ikwerre": [
+        "Isiokpo",
+        "Elele",
+        "Omerelu",
+        "Apani",
+        "Umu anwa",
+        "Ubima",
+        "Omagwa",
+        "Ozuaha",
+        "Igwuruta",
+        "Aluu"
+      ],
+
+      "Khana": [
+        "Bori",
+        "Zaakpori",
+        "Sogho",
+        "Okwali",
+        "Kaani",
+        "Bargha",
+        "Taabaa",
+        "Beeri",
+        "Bane",
+        "Kono",
+        "Wiiyaakara",
+        "Boue",
+        "Uegwere"
+      ],
+
+      "Obio/Akpor": [
+        "Elelenwo",
+        "Rumuola",
+        "Choba",
+        "Woji",
+        "Rumuomasi",
+        "Rumuokwurusi",
+        "Rumuokoro",
+        "Rumuodumaya",
+        "Rukpokwu",
+        "Rumuodara",
+        "Rumuigbo",
+        "Rumueme",
+        "Rumuokwuta",
+        "Ozuoba",
+        "Ogbogoro",
+        "Rumuolumeni",
+        "Mgbuoba",
+        "Eneka",
+        "Oginigba",
+        "Alakahia",
+        "Rumuekini",
+        "Rumuosi",
+        "Eliogbolo"
+      ],
+
+      "Ogba/Egbema/Ndoni": [
+        "Omoku",
+        "Obrikom",
+        "Erema",
+        "Ogbogu",
+        "Obagi",
+        "Obite",
+        "Egi",
+        "Egbema",
+        "Ndoni",
+        "Igburu",
+        "Usomini"
+      ],
+
+      "Ogu/Bolo": [
+        "Ogu",
+        "Bolo",
+        "Tende Ama",
+        "Ele",
+        "Ogu Town",
+        "Bolo Town"
+      ],
+
+      "Okrika": [
+        "Okrika",
+        "Ogoloma",
+        "Ogu",
+        "Abuloma",
+        "Ibaka",
+        "Isaka",
+        "Oba",
+        "Kiri"
+      ],
+
+      "Omuma": [
+        "Eberi",
+        "Ofeh",
+        "Egbelu",
+        "Umuogba",
+        "Owu",
+        "Abaoma",
+        "Umuche",
+        "Umuogodo"
+      ],
+
+      "Opobo/Nkoro": [
+        "Opobo",
+        "Nkoro",
+        "Kalaibiama",
+        "Queens Town",
+        "Minima",
+        "Ukonu",
+        "Opuoko"
+      ],
+
+      "Oyigbo": [
+        "Afam",
+        "Oyigbo",
+        "Obeama",
+        "Okoloma",
+        "Komkom",
+        "Asa",
+        "Umuechem"
+      ],
+
+      "Port Harcourt": [
+        "Diobu",
+        "Mile 1",
+        "Mile 2",
+        "Mile 3",
+        "Borokiri",
+        "Old GRA",
+        "New GRA",
+        "D-Line",
+        "Town",
+        "Elekahia",
+        "Abuloma",
+        "Amadi-Ama",
+        "Ogbunabali",
+        "Orominike",
+        "Oroworukwo",
+        "Rumuwoji"
+      ],
+
+      "Tai": [
+        "Sakpenwa",
+        "Koroma",
+        "Botem",
+        "Kpite",
+        "Nonwa",
+        "Ban-Ogoi",
+        "Tua-Tua",
+        "Gio",
+        "Toru"
+      ]
+
     };
 
     const lgaSelect = document.getElementById("lgaSelect");
@@ -70,14 +361,15 @@
       select.appendChild(option);
     }
 
-    // Fill the LGA dropdown once
+    // Populate all 23 LGAs.
     for (const lga in lgaTowns) {
       addOption(lgaSelect, lga, lga);
     }
 
-    // Build the town list for the chosen LGA (and re-select a town if given)
+    // Build community dropdown.
     function buildTowns(keepTown) {
       townSelect.innerHTML = "";
+
       const towns = lgaTowns[lgaSelect.value] || [];
 
       if (towns.length === 0) {
@@ -87,9 +379,11 @@
       }
 
       addOption(townSelect, "Select Town/Community", "");
-      towns.forEach(function (town) {
+
+      towns.forEach(function(town) {
         addOption(townSelect, town, town);
       });
+
       townSelect.disabled = false;
 
       if (keepTown && towns.indexOf(keepTown) !== -1) {
@@ -97,48 +391,59 @@
       }
     }
 
-    // When LGA changes, refill the town dropdown
-    lgaSelect.addEventListener("change", function () {
+    // Update communities whenever LGA changes.
+    lgaSelect.addEventListener("change", function() {
       formError.textContent = "";
       buildTowns("");
     });
 
-    // Runs on first load AND when the user comes back with the Back button.
-    // The browser restores the LGA but not the towns, so rebuild them here.
-    window.addEventListener("pageshow", function () {
-      let savedLGA = "", savedTown = "";
+    // Restore saved selections.
+    window.addEventListener("pageshow", function() {
+      let savedLGA = "";
+      let savedTown = "";
+
       try {
         savedLGA = sessionStorage.getItem("rm_lga") || "";
         savedTown = sessionStorage.getItem("rm_town") || "";
-      } catch (err) {}
+      } catch(err) {}
 
-      if (!lgaSelect.value && savedLGA) lgaSelect.value = savedLGA;
+      if (!lgaSelect.value && savedLGA) {
+        lgaSelect.value = savedLGA;
+      }
+
       buildTowns(townSelect.value || savedTown);
     });
 
-    // Search: check both are chosen, then go to the results page
-    document.getElementById("searchForm").addEventListener("submit", function (e) {
-      e.preventDefault();
+    // Search form validation.
+    document.getElementById("searchForm")
+      .addEventListener("submit", function(e) {
 
-      if (!lgaSelect.value) {
-        formError.textContent = "Please select your LGA.";
-        return;
-      }
-      if (!townSelect.value) {
-        formError.textContent = "Please select your town or community.";
-        return;
-      }
+        e.preventDefault();
 
-      try {
-        sessionStorage.setItem("rm_lga", lgaSelect.value);
-        sessionStorage.setItem("rm_town", townSelect.value);
-      } catch (err) {}
+        if (!lgaSelect.value) {
+          formError.textContent = "Please select your LGA.";
+          return;
+        }
 
-      // File name must match exactly (Results.html vs results.html) on GitHub Pages
-      window.location.href =
-        "Results.html?lga=" + encodeURIComponent(lgaSelect.value) +
-        "&town=" + encodeURIComponent(townSelect.value);
-    });
+        if (!townSelect.value) {
+          formError.textContent =
+            "Please select your town or community.";
+          return;
+        }
+
+        try {
+          sessionStorage.setItem("rm_lga", lgaSelect.value);
+          sessionStorage.setItem("rm_town", townSelect.value);
+        } catch(err) {}
+
+        window.location.href =
+          "Results.html?lga=" +
+          encodeURIComponent(lgaSelect.value) +
+          "&town=" +
+          encodeURIComponent(townSelect.value);
+
+      });
+
   </script>
 </body>
 </html>

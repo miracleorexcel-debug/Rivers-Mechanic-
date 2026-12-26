@@ -50,7 +50,7 @@ const mechanics = [
     landmark: "Beside yemsonat filling station trans-"
   },
   
-    // Elelenwo-Akpajo //
+    // Akpajo //
   {
     name: "",
     phone: "",
@@ -63,7 +63,7 @@ const mechanics = [
     name: "",
     phone: "",
     lga: "Obio/Akpor",
-    location: "Elelenwo-Akpajo",
+    location: "Akpajo",
     specialty: "Vulcanizer",
     landmark: "Opposite Chicken Republic"
   },
@@ -71,7 +71,7 @@ const mechanics = [
     name: "",
     phone: "",
     lga: "Obio/Akpor",
-    location: "Elelenwo-Akpajo",
+    location: "Akpajo",
     specialty: "Vulcanizer",
     landmark: "Opposite Eagle Watch Security Limited"
   },
@@ -79,7 +79,7 @@ const mechanics = [
     name: "",
     phone: "",
     lga: "Obio/Akpor",
-    location: "Elelenwo-Akpajo",
+    location: "Akpajo",
     specialty: "Vulcanizer",
     landmark: "Beside Dynamic Intel Gospel Center, Akpajo"
   },
@@ -87,7 +87,7 @@ const mechanics = [
     name: "",
     phone: "",
     lga: "Obio/Akpor",
-    location: "Elelenwo-Akpajo",
+    location: "Akpajo",
     specialty: "Vulcanizer",
     landmark: "Opposite UK Redeem Interior, beside Primary School"
   },

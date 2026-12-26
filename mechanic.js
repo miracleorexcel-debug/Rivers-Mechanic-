@@ -50,6 +50,47 @@ const mechanics = [
     landmark: "Beside yemsonat filling station trans-"
   },
   
+    // Elelenwo-Akpajo //
+  {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Akpajo",
+    specialty: "Vulcanizer",
+    landmark: "Opposite Anan Energy Filling Station"
+  },
+  {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo-Akpajo",
+    specialty: "Vulcanizer",
+    landmark: "Opposite Chicken Republic"
+  },
+  {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo-Akpajo",
+    specialty: "Vulcanizer",
+    landmark: "Opposite Eagle Watch Security Limited"
+  },
+  {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo-Akpajo",
+    specialty: "Vulcanizer",
+    landmark: "Beside Dynamic Intel Gospel Center, Akpajo"
+  },
+  {
+    name: "",
+    phone: "",
+    lga: "Obio/Akpor",
+    location: "Elelenwo-Akpajo",
+    specialty: "Vulcanizer",
+    landmark: "Opposite UK Redeem Interior, beside Primary School"
+  },
   
   
   // Elelenwo//
